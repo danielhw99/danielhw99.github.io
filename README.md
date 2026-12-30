@@ -1,15 +1,5 @@
 # 이형욱 | Backend Developer Portfolio
 
-React + TypeScript + Vite 기반의 정적 포트폴리오 사이트입니다. GitHub Pages에 배포하며 MoneySheet 운영 서버와 독립되어 있습니다.
-
-## 로컬 실행
-```sh
-npm ci
-npm run dev
-npm run build
-npm run preview
-```
-
 ## 내용 관리
 - `src/main.tsx`: 프로필, 프로젝트 데이터, 트러블슈팅, 기술 스택
 - `src/styles.css`: 반응형 디자인과 테마
