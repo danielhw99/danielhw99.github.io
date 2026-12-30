@@ -40,3 +40,13 @@ ul{padding-left:23px;margin:0}li{margin:5px 0}
 .footer{width:min(100% - 48px,860px);margin:auto;display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding:20px 0 36px;color:var(--muted);font-size:12px}
 @media(max-width:600px){html{scroll-padding-top:115px}.container,.nav,.footer{width:calc(100% - 36px)}.nav{flex-wrap:wrap;gap:8px 14px;padding:10px 0}.nav nav{order:3;flex-basis:100%;justify-content:space-between;gap:13px}.hero{padding-top:26px;margin-bottom:25px}section{margin-bottom:43px}.section-heading h2,.contact h2{font-size:24px}.profile-row{gap:16px;align-items:flex-start}.hero-photo{width:100px;flex:0 0 100px}.profile-links{font-size:13px}.timeline div{grid-template-columns:1fr;gap:0}.timeline span{grid-row:auto}.detail-top{grid-template-columns:75px 1fr;gap:13px}.detail-image{width:75px;height:70px}.detail-top h3{font-size:22px}.detail-role{font-size:13px}.skill{grid-template-columns:1fr;gap:4px}.footer{flex-wrap:wrap}.case-body{padding-left:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* Readable case studies, rather than collapsed summary cards. */
+.case-article{padding:22px 0 25px;border-top:1px solid var(--line)}
+.case-title{font-size:21px;line-height:1.55;color:var(--heading);margin:0 0 15px;display:flex;align-items:baseline;gap:12px;font-weight:700;letter-spacing:-.025em}
+.case-title .case-no{flex-shrink:0;font-size:13px;font-weight:500}
+.case-article .case-body{border:0;padding:0;margin:0;line-height:1.9}
+.case-article .case-body>div+div{margin-top:22px}
+.case-article .case-body h6{font-size:16px;color:var(--heading);margin:0 0 7px;font-weight:700}
+.case-article .case-body p{font-size:15px;line-height:1.95;margin:0 0 12px;color:var(--ink)}
+.case-article .case-body p.case-result{color:var(--heading);padding:12px 0 0;margin-top:9px;border-top:1px solid var(--line)}
+@media(max-width:600px){.case-title{font-size:19px}.case-article .case-body p{font-size:15px}}
