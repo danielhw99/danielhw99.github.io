@@ -1,4 +1,4 @@
-import React, {useState} from 'react';
+import React from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
 
@@ -37,11 +37,6 @@ function currentPage(): Page {
 }
 function App(){
   const page=currentPage();
-  const [dark,setDark]=useState(()=>localStorage.getItem('portfolio-theme')==='dark');
-  React.useEffect(()=>{
-    document.documentElement.dataset.theme=dark?'dark':'light';
-    localStorage.setItem('portfolio-theme',dark?'dark':'light');
-  },[dark]);
   React.useEffect(()=>{
     document.title=pages.find(p=>p.id===page)!.label+' | 이형욱 · Backend Developer';
     if (window.location.hash) requestAnimationFrame(()=>document.getElementById(window.location.hash.slice(1))?.scrollIntoView());
@@ -50,7 +45,6 @@ function App(){
     <header className="header"><div className="nav">
       <a href="/" className="brand"><span>danielhw99</span></a>
       <nav aria-label="페이지 메뉴">{pages.map(p=><a key={p.id} href={'/'+p.id+'/'} aria-current={page===p.id?'page':undefined}>{p.label}</a>)}</nav>
-      <button className="theme" aria-label={dark?'밝은 테마':'어두운 테마'} onClick={()=>setDark(v=>!v)}>{dark?'☀':'☾'}</button>
     </div></header>
     <main id="home" className="container">
 {page==='about' && <>
@@ -89,10 +83,11 @@ function App(){
   </section>
   <section id="strengths"><Heading kicker="STRENGTHS" title="핵심 역량"/>
     <ul className="resume-bullets">
-      <li><strong>백엔드 API 설계 및 구현</strong> · Java, Spring Boot, JPA 기반 REST API 및 도메인 간 연동</li>
-      <li><strong>데이터 정합성 및 성능 개선</strong> · 동일 요청 중복 저장 방지, 집계 쿼리 개선, 트랜잭션 검증</li>
-      <li><strong>서비스 배포 및 운영</strong> · 개인 Ubuntu 서버와 Docker Compose, GitHub Actions 기반 운영 경험</li>
-      <li><strong>AI 활용과 검증</strong> · 요구사항·서비스 정책 직접 설계, 구현 결과 확인, 테스트 및 오류 모니터링</li>
+      <li>Java, Spring Boot, JPA를 활용한 REST API 개발 및 도메인 간 서비스 연동</li>
+      <li>Idempotency Key와 DB 제약 조건을 통한 중복 저장 방지 및 데이터 정합성 검증</li>
+      <li>JPQL 집계 쿼리와 실행 시간 측정을 통한 데이터 조회 성능 개선</li>
+      <li>Docker Compose, GitHub Actions를 활용한 개인 Ubuntu 서버 배포 및 서비스 운영</li>
+      <li>AI 코딩 도구를 활용한 개발과 자동화 테스트·로그 분석을 통한 구현 결과 검증</li>
     </ul>
   </section>
   <section id="work-experience"><Heading kicker="EXPERIENCE" title="경험"/>

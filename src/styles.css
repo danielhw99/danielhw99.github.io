@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
 :root{color-scheme:light;--bg:#fafbfc;--surface:#fff;--ink:#24292f;--muted:#57606a;--heading:#415a72;--line:#d8dee4;--accent:#38628b;--soft:#eef2f6}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0d1117;--surface:#161b22;--ink:#e6edf3;--muted:#8b949e;--heading:#c9d9eb;--line:#30363d;--accent:#58a6ff;--soft:#21262d}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);font-family:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.85;word-break:keep-all;overflow-wrap:break-word}
@@ -9,7 +8,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav{width:min(100% - 48px,860px);margin:auto;min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:22px}
 .brand{font-size:16px;color:var(--heading);font-weight:600;text-decoration:none}.nav nav{display:flex;gap:24px;margin-left:auto}.nav nav a{font-size:14px;color:var(--muted);text-decoration:none}.nav nav a:hover{color:var(--accent);text-decoration:underline}
-.theme{background:transparent;border:1px solid var(--line);border-radius:5px;width:35px;height:35px;font-size:19px;line-height:1}
 .container{width:min(100% - 48px,860px);margin:auto}
 section{margin:0 0 62px}
 .hero{padding:42px 0 0;margin-bottom:35px}
