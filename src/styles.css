@@ -50,3 +50,15 @@ ul{padding-left:23px;margin:0}li{margin:5px 0}
 .case-article .case-body p{font-size:15px;line-height:1.95;margin:0 0 12px;color:var(--ink)}
 .case-article .case-body p.case-result{color:var(--heading);padding:12px 0 0;margin-top:9px;border-top:1px solid var(--line)}
 @media(max-width:600px){.case-title{font-size:19px}.case-article .case-body p{font-size:15px}}
+/* Shared navigation for standalone pages. */
+.nav nav a[aria-current="page"]{color:var(--heading);font-weight:700;text-decoration:none;border-bottom:2px solid var(--accent)}
+.page-intro{margin-bottom:36px}
+.page-intro .lead{color:var(--muted)}
+.resume-profile .profile-heading:first-child{margin-top:0}
+.resume-project{border-top:1px solid var(--line);padding:20px 0}
+.resume-project-heading{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 16px}
+.resume-project-heading h3{margin:0;font-size:22px;color:var(--heading)}
+.resume-project-heading span{font-size:14px;color:var(--muted)}
+.resume-project p{margin:5px 0 10px}
+.resume-project ul{margin-bottom:12px}
+@media(max-width:600px){.nav nav{justify-content:space-between;gap:15px}.resume-project-heading h3{font-size:19px}}
